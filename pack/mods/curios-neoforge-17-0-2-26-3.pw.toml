@@ -1,0 +1,13 @@
+name = "curios-neoforge-17.0.2+26.3"
+filename = "curios-neoforge-17.0.2+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vvuO3ImH/versions/bSnCUKKF/curios-neoforge-17.0.2%2B26.3.jar"
+hash-format = "sha512"
+hash = "c643b99e9e1600d0de5a04bd35fb1def89b04254ddb3564d78ffbea13a29cb1932e6c299880afc20af97f38601bf96806165f2c6066ee70cbe8c3d36528ae1d1"
+
+[update]
+[update.modrinth]
+mod-id = "vvuO3ImH"
+version = "bSnCUKKF"

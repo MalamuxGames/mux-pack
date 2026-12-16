@@ -1,0 +1,13 @@
+name = "wunderlib-26.303.0-neoforge"
+filename = "wunderlib-26.303.0-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8O0Adq7w/versions/hFhNVKuc/wunderlib-26.303.0-neoforge.jar"
+hash-format = "sha512"
+hash = "806538add29fdcc7ccfde85270860cc58a49caba3e94a7c8bad9848ee1db1fcdf5b96ec3bc6714dda68eb08eefa5e79aed088d8c93003ac4a1f426f197ad6344"
+
+[update]
+[update.modrinth]
+mod-id = "8O0Adq7w"
+version = "hFhNVKuc"

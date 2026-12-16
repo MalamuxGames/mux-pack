@@ -1,0 +1,12 @@
+Copyright (c) 2026 MalamuxGames. All Rights Reserved.
+
+This repository hosts the Muxcraft modpack for its players. It contains the pack's file list, configuration, and the
+compiled mods made by MalamuxGames (the files in pack/mods/ that are not .pw.toml entries, e.g. muxwest-*.jar,
+muxfauna-*.jar). Those mods, their textures, models, sounds, music and text are the property of MalamuxGames.
+
+You may download and use them only to play on Muxcraft through the provided launcher instance. You may NOT
+redistribute, reupload, mirror, modify, decompile for reuse, include in other modpacks, or sell any of them, in whole
+or in part, without written permission from MalamuxGames.
+
+Third-party mods and resource packs are NOT hosted here: the pack only links to their official downloads on Modrinth
+(the .pw.toml entries), and they remain the property of their authors under their own licenses.

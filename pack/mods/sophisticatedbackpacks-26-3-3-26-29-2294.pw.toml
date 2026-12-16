@@ -1,0 +1,13 @@
+name = "sophisticatedbackpacks-26.3-3.26.29.2294"
+filename = "sophisticatedbackpacks-26.3-3.26.29.2294.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TyCTlI4b/versions/Hcv9im6q/sophisticatedbackpacks-26.3-3.26.29.2294.jar"
+hash-format = "sha512"
+hash = "f4ef8c3d4d34924e2dc4752616d262bd336eb58fe80edbc03b357f38807877f06a9c5947a15c87a16157edbdc4e844e7686cd236fa6ff8d189a690129507f583"
+
+[update]
+[update.modrinth]
+mod-id = "TyCTlI4b"
+version = "Hcv9im6q"

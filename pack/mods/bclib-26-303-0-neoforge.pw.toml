@@ -1,0 +1,13 @@
+name = "bclib-26.303.0-neoforge"
+filename = "bclib-26.303.0-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BgNRHReB/versions/atJqqQ3F/bclib-26.303.0-neoforge.jar"
+hash-format = "sha512"
+hash = "e0d3468ae14834333c7b2e59053ae222ad3985690b53a797b0f4e4f29a92c1287191379d642299c6695619929abdfec7d35611798c390dcb75d3705722faf943"
+
+[update]
+[update.modrinth]
+mod-id = "BgNRHReB"
+version = "atJqqQ3F"

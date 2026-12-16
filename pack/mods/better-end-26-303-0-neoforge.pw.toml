@@ -1,0 +1,13 @@
+name = "better-end-26.303.0-neoforge"
+filename = "better-end-26.303.0-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gc8OEnCC/versions/TvxsP4o0/better-end-26.303.0-neoforge.jar"
+hash-format = "sha512"
+hash = "f254dd323aa6627ed4e53ba2fc100c06f29166595fbce0156437036aa77442a1c4cd3811f7bf752296fb60c40258856c257912265cfe3fc2e6abf6f18d0df925"
+
+[update]
+[update.modrinth]
+mod-id = "gc8OEnCC"
+version = "TvxsP4o0"
