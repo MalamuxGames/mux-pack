@@ -16,7 +16,7 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "15 MB",
@@ -29,6 +29,21 @@
         "Look for a high barn roof in open country. Check the pantry and climb the hayloft ladder."
       ],
       "news": [
+        {
+          "title": "Listen for mountain lions after dark",
+          "tag": "Pack update",
+          "date": "Dec 16, 2026",
+          "release": "2.1.1",
+          "body": "A cougar’s cry carries across the canyon at night. A cornered black bear huffs through its nose. Hear a grizzly rise and roar? Give it room before it charges. This update retunes 15 sounds for the three predators.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Stock ranches on the frontier",
           "tag": "Pack update",

@@ -9,8 +9,8 @@ file = "mods/muxexpeditions-1.0.2.jar"
 hash = "f5bc97a37e61930e2b08352995185ea4f7db06b447f854a542102d9b5bce728e"
 
 [[files]]
-file = "mods/muxfauna-1.2.0.jar"
-hash = "205b6412dab47ee7656c60405a581e6a2c8acb79bd9d28d32875c2684939915a"
+file = "mods/muxfauna-1.2.1.jar"
+hash = "1a4d4d5506301b4a24949f754236506c55af5bf50820fe61f2dd0c44c3edc07c"
 
 [[files]]
 file = "mods/muxfishing-1.1.1.jar"
