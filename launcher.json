@@ -16,19 +16,37 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.1.2",
+      "version": "2.2.0",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "15 MB",
-      "mods": 17,
+      "mods": 18,
       "tips": [
-        "Type /outfitter to learn Muxcraft recipes. Open the recipe book at your crafting table.",
-        "Use /saddlebags for 27 personal slots and /reclaim to collect lost gear in survival.",
-        "Mark camp with /bearing save camp. Use /bearing ride camp for a heading and distance.",
-        "File /deed claim on open land. Only grant /deed trust to someone you trust with every plot.",
-        "Look for a high barn roof in open country. Check the pantry and climb the hayloft ladder."
+        "Press E for the Outfitter. Click for recipes, right-click for uses and press Ctrl+F to search.",
+        "Press M for the atlas. Use B to mark camp and N to toggle the minimap.",
+        "Aim at an animal to see its name and health. Press K for your Field Kit and display settings.",
+        "Press U for saddlebags. Carry a crafting table to unfold a workbench from the Field Kit.",
+        "Visit a hitching post and type /coach register Camp. Ride between stops with /coach ride Camp.",
+        "Set a feed trough above a barrel of fodder. Crouch and use wheat on the trough to turn it on.",
+        "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse.",
+        "Recover lost gear with /reclaim. Only use /deed trust for a rider you trust with every plot."
       ],
       "news": [
+        {
+          "title": "Pack your Frontier Field Kit",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.2.0",
+          "body": "Press E to browse recipes and ingredient uses. Mark camp with B, open the atlas with M and aim at wildlife for names and health. Press K for saddlebags, travel, optional voice chat and display settings. Look for new leatherwork on the hotbar and crafting screens. Update the pack before joining.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Watch the outlaw’s gun hand",
           "tag": "Pack update",
