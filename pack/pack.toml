@@ -1,12 +1,12 @@
 name = "Muxcraft"
 author = "Muxcraft"
-version = "2.3.4"
+version = "2.3.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "08e7ebc3a877a7e31ce4e595d1cfb1d0fa16cc76bed46ab9812e67ec201bf5e4"
+hash = "908f5c23d05b66d5180a18f15a9b7ed6794d72527ac9143bbc393d3fa0b62886"
 
 [versions]
 minecraft = "26.3"

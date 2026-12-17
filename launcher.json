@@ -16,10 +16,10 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.4",
+      "version": "2.3.5",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
-      "size": "28 MB",
+      "size": "27 MB",
       "mods": 24,
       "tips": [
         "Press M then D in the atlas to see deeds. Select a nearby plot and choose Claim plot.",
@@ -35,6 +35,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "Copper Bend at sundown",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.5",
+          "body": "The main menu now plays Copper Bend. Listen for fingerpicked guitar and the answering fiddle as the sun sets over the frontier. Use the Music slider to adjust the volume.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Hickory handles and a sharper axe",
           "tag": "Pack update",
