@@ -13,28 +13,40 @@ file = "mods/muxfauna-1.3.0.jar"
 hash = "2486a1837e5ef31762074af40381e56490c0be30d6e26ac297217fefc7f027ad"
 
 [[files]]
-file = "mods/muxfieldkit-1.0.0.jar"
-hash = "601b8db0c8ad642941aa8729288dcaa84b59d15d582b0907a4003446f14819ed"
+file = "mods/muxfieldkit-1.1.0.jar"
+hash = "04d07eccaf1d5a23c24fdf0481193b0b1f1bb494ac93d280a7499d5d32d7e431"
 
 [[files]]
 file = "mods/muxfishing-1.1.1.jar"
 hash = "669c955fbb2e827c7d250280a07b0a3029f52859e99d141b10a70d26c2892449"
 
 [[files]]
-file = "mods/muxfrontierlib-1.3.1.jar"
-hash = "efd74d204c5cbf9f838e8050fccf50001edae2d01718ffb544a558c40ad2d604"
+file = "mods/muxfrontierlib-1.3.2.jar"
+hash = "519c33cc68a4029306d86fa5e9427bf7fef8f2498eca441f2e034bd1dfc5412a"
 
 [[files]]
-file = "mods/muxgazette-1.1.1.jar"
-hash = "ca5d44381a8f697dd26f49f32fce11e9f170c7b8289831ae78c3bb9996b338d0"
+file = "mods/muxgazette-1.1.2.jar"
+hash = "59d822847977a140f66c062145ffb6c034977f4fb12bc2917907381ad9ff9b77"
 
 [[files]]
 file = "mods/muxgold-1.2.1.jar"
 hash = "46397a282039e94c547a9fa320cad3b2c02ec1678f1344935d32a0023f362783"
 
 [[files]]
+file = "mods/muxheritage-1.0.0.jar"
+hash = "80fe99015d767fdb138a3db305822ae65cbfd36d50f77b7b14f613aeb6369330"
+
+[[files]]
+file = "mods/muxhorizon-1.0.0.jar"
+hash = "fdc1b58e9c60358436adce01255c86a0e97a7b408f268a98956b27024120f06a"
+
+[[files]]
 file = "mods/muxlegends-1.2.0.jar"
 hash = "1591be87b0c9785d5eefcd56738ea64ce8af96cd8dc1c6957dc0f9bb6d4676d5"
+
+[[files]]
+file = "mods/muxoutfit-1.0.0.jar"
+hash = "03590924923dd0c3b3a3846930c1cb8c0f17ac366e9786ca3f53e9e342a57602"
 
 [[files]]
 file = "mods/muxpirates-1.1.1.jar"
@@ -51,6 +63,14 @@ hash = "7f49e8f562d1ae8cfa8ee83142dc2c52da3d1b5821055213c245baf3e745baa8"
 [[files]]
 file = "mods/muxsaloon-1.1.1.jar"
 hash = "24c491ec3341a5656e5fda9551f46a50a103118451d4bfc708c629de29589c85"
+
+[[files]]
+file = "mods/muxtalltales-1.0.0.jar"
+hash = "2d3de3557eda6be40548774b61d2746c3a4759b027becc8a0d1033c40cd5e923"
+
+[[files]]
+file = "mods/muxterritories-1.0.0.jar"
+hash = "f734bd8e5d2ec915a10de76dae65c3dbd3363fd626e96e706421935c6c938aa2"
 
 [[files]]
 file = "mods/muxtowns-1.1.0.jar"

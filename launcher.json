@@ -16,22 +16,38 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
-      "size": "15 MB",
-      "mods": 18,
+      "size": "19 MB",
+      "mods": 23,
       "tips": [
-        "Press E for the Outfitter. Click for recipes, right-click for uses and press Ctrl+F to search.",
+        "Open Options → Language to choose Español. Press J to read the trail journal in your selected language.",
+        "Press G to preview lighting and shadows. Use Lean for lighter graphics or return to Plain.",
+        "Press K for your harness and Tall Tales. Search @muxoutfit in the E catalogue for storage recipes.",
+        "Use a Brass Linking Key on a Stock Register, then on your nearby cabinets to search them together.",
+        "Take a warrant out into open country. Try it on sand, stone or gravel and watch the ground.",
+        "Use /territory in the Nether and outer End. Keep an eye out for the old freight lift.",
+        "Use /deed pin to keep one of your plots ticking while you travel. Logging out releases the pin.",
         "Press M for the atlas. Use B to mark camp and N to toggle the minimap.",
-        "Aim at an animal to see its name and health. Press K for your Field Kit and display settings.",
-        "Press U for saddlebags. Carry a crafting table to unfold a workbench from the Field Kit.",
-        "Visit a hitching post and type /coach register Camp. Ride between stops with /coach ride Camp.",
-        "Set a feed trough above a barrel of fodder. Crouch and use wheat on the trough to turn it on.",
-        "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse.",
-        "Recover lost gear with /reclaim. Only use /deed trust for a rider you trust with every plot."
+        "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "High Noon on the frontier",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.0",
+          "body": "Open the camera with G to try the new light, textures and shadows. Press K to fit a traveling harness or hunt a bounty. Link cabinets at home, then ride out in search of the new Nether and End settlements. For Spanish, open Options → Language and choose Español. Your journal switches too. Update the pack before joining.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Pack your Frontier Field Kit",
           "tag": "Pack update",
