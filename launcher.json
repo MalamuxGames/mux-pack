@@ -16,12 +16,14 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
-      "size": "21 MB",
-      "mods": 23,
+      "size": "28 MB",
+      "mods": 24,
       "tips": [
+        "Press M then D in the atlas to see deeds. Select a nearby plot and choose Claim plot.",
+        "Try F5 in third person to see your rider lean into a sprint or settle into the saddle.",
         "Open Options → Language to choose Español. Press J to read the trail journal in your selected language.",
         "Press G to preview lighting and shadows. Use Lean for lighter graphics or return to Plain.",
         "Press K for your harness and Tall Tales. Search @muxoutfit in the E catalogue for storage recipes.",
@@ -33,6 +35,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "Claim your corner of the frontier",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.2",
+          "body": "Open your atlas with M, press D and select a nearby plot to claim it. Try F5 to see the new riding, climbing and sprinting motions. Watch for changes in the herd, too. Back at the title screen, look for the new Frontier Wildlands sign, sunset panorama and the original instrumental Sunset Trail. Choose Update Modpack before joining.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "New faces on the frontier",
           "tag": "Pack update",

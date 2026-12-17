@@ -13,16 +13,16 @@ file = "mods/muxfauna-1.3.1.jar"
 hash = "a33e72ace5f76400db06afec26effb212a8dd9020c82c33e99011a108e3b45c0"
 
 [[files]]
-file = "mods/muxfieldkit-1.1.1.jar"
-hash = "8ca815cfd1fd639d63cbaed51f6b2a268a0d6095f905dec0061ff1ea2bbd368f"
+file = "mods/muxfieldkit-1.1.2.jar"
+hash = "824a756ea7c8c58f6bb935a686940521e34d0ecfa387cf6b099ad26371975a30"
 
 [[files]]
 file = "mods/muxfishing-1.1.2.jar"
 hash = "f833dea864b9594d0e79c70fa5b1ccdd7eab2a06a27f71ce8c15b02da5ee8795"
 
 [[files]]
-file = "mods/muxfrontierlib-1.3.3.jar"
-hash = "46d28085638dc10fb385b2d5f1dc49d4a610057e2721e32c870b5074111560de"
+file = "mods/muxfrontierlib-1.3.4.jar"
+hash = "ab30dfd44f44bb36f000a6fcbd2ed9c1de7de8176d4cafe6f87e25306c5fba43"
 
 [[files]]
 file = "mods/muxgazette-1.1.3.jar"
@@ -33,8 +33,8 @@ file = "mods/muxgold-1.2.2.jar"
 hash = "771aee360a779777000cc978db77c41e2c1cab608675e0a32d3e7f3d6097b6cd"
 
 [[files]]
-file = "mods/muxheritage-1.0.1.jar"
-hash = "59d9d5f57f9ecfa819edc65668a952537c553e2cbf20ec359c292a5a3bbbba92"
+file = "mods/muxheritage-1.0.2.jar"
+hash = "e69ae42bbae4412701022b5bb670c4aedd67dc4fcb951d97b8840c81cd24305f"
 
 [[files]]
 file = "mods/muxhorizon-1.0.1.jar"
@@ -43,6 +43,10 @@ hash = "cc320abf589da4ed6fecc9a429e896b581ec267cafd0b9a8f5d466a73dad9a1a"
 [[files]]
 file = "mods/muxlegends-1.2.1.jar"
 hash = "a3117a268a89fa0fe156a913e85f1d502d1cb369a83a040baf0a120b2ed03db0"
+
+[[files]]
+file = "mods/muxmotion-1.0.0.jar"
+hash = "9273fd1153b021b0260438b8329f15911e52949cbc3603170d67bfc2cb76516e"
 
 [[files]]
 file = "mods/muxoutfit-1.0.0.jar"
