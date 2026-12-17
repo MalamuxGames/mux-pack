@@ -33,8 +33,8 @@ file = "mods/muxgold-1.2.2.jar"
 hash = "771aee360a779777000cc978db77c41e2c1cab608675e0a32d3e7f3d6097b6cd"
 
 [[files]]
-file = "mods/muxheritage-1.0.3.jar"
-hash = "61a32b783e4ad8622bfb282c1dd1890518b9b3c6d6eb97738bb02ea56bf1a838"
+file = "mods/muxheritage-1.0.4.jar"
+hash = "f4a2a13bce06d92c3d423dae4811551932e19967aa9cb181b82fe2d047761a3a"
 
 [[files]]
 file = "mods/muxhorizon-1.0.1.jar"
