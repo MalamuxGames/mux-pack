@@ -16,10 +16,10 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.0",
+      "version": "2.3.1",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
-      "size": "19 MB",
+      "size": "21 MB",
       "mods": 23,
       "tips": [
         "Open Options → Language to choose Español. Press J to read the trail journal in your selected language.",
@@ -33,6 +33,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "New faces on the frontier",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.1",
+          "body": "Take a closer look at the ranch animals, the traders in town and the creatures waiting in the mines. Try a new coat of armor with a hand-tooled trim. To read the journal, market notices and survey reports in Spanish, open Options → Language and choose Español. Update Modpack before joining.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "High Noon on the frontier",
           "tag": "Pack update",

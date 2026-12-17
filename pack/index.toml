@@ -1,68 +1,68 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/muxcommerce-1.1.0.jar"
-hash = "f8f1775c416a7c12f27543ab3ccfe5e75adc1e855ed835afc3c755fcf27a7922"
+file = "mods/muxcommerce-1.1.1.jar"
+hash = "86d5a3ddeb09da9de049c8187ef4b9efe1395c536a9f447b0d00a794083c4961"
 
 [[files]]
-file = "mods/muxexpeditions-1.0.2.jar"
-hash = "f5bc97a37e61930e2b08352995185ea4f7db06b447f854a542102d9b5bce728e"
+file = "mods/muxexpeditions-1.0.3.jar"
+hash = "91615fd349ac77774f3740dec24bd5514cd8c7b2368d15901c1c6262cb8a0e1f"
 
 [[files]]
-file = "mods/muxfauna-1.3.0.jar"
-hash = "2486a1837e5ef31762074af40381e56490c0be30d6e26ac297217fefc7f027ad"
+file = "mods/muxfauna-1.3.1.jar"
+hash = "a33e72ace5f76400db06afec26effb212a8dd9020c82c33e99011a108e3b45c0"
 
 [[files]]
-file = "mods/muxfieldkit-1.1.0.jar"
-hash = "04d07eccaf1d5a23c24fdf0481193b0b1f1bb494ac93d280a7499d5d32d7e431"
+file = "mods/muxfieldkit-1.1.1.jar"
+hash = "8ca815cfd1fd639d63cbaed51f6b2a268a0d6095f905dec0061ff1ea2bbd368f"
 
 [[files]]
-file = "mods/muxfishing-1.1.1.jar"
-hash = "669c955fbb2e827c7d250280a07b0a3029f52859e99d141b10a70d26c2892449"
+file = "mods/muxfishing-1.1.2.jar"
+hash = "f833dea864b9594d0e79c70fa5b1ccdd7eab2a06a27f71ce8c15b02da5ee8795"
 
 [[files]]
-file = "mods/muxfrontierlib-1.3.2.jar"
-hash = "519c33cc68a4029306d86fa5e9427bf7fef8f2498eca441f2e034bd1dfc5412a"
+file = "mods/muxfrontierlib-1.3.3.jar"
+hash = "46d28085638dc10fb385b2d5f1dc49d4a610057e2721e32c870b5074111560de"
 
 [[files]]
-file = "mods/muxgazette-1.1.2.jar"
-hash = "59d822847977a140f66c062145ffb6c034977f4fb12bc2917907381ad9ff9b77"
+file = "mods/muxgazette-1.1.3.jar"
+hash = "00b63c0e1778ac7b06c5f130d04c836503d61f1cc00818221a7f5f16a1bfd7a1"
 
 [[files]]
-file = "mods/muxgold-1.2.1.jar"
-hash = "46397a282039e94c547a9fa320cad3b2c02ec1678f1344935d32a0023f362783"
+file = "mods/muxgold-1.2.2.jar"
+hash = "771aee360a779777000cc978db77c41e2c1cab608675e0a32d3e7f3d6097b6cd"
 
 [[files]]
-file = "mods/muxheritage-1.0.0.jar"
-hash = "80fe99015d767fdb138a3db305822ae65cbfd36d50f77b7b14f613aeb6369330"
+file = "mods/muxheritage-1.0.1.jar"
+hash = "59d9d5f57f9ecfa819edc65668a952537c553e2cbf20ec359c292a5a3bbbba92"
 
 [[files]]
-file = "mods/muxhorizon-1.0.0.jar"
-hash = "fdc1b58e9c60358436adce01255c86a0e97a7b408f268a98956b27024120f06a"
+file = "mods/muxhorizon-1.0.1.jar"
+hash = "cc320abf589da4ed6fecc9a429e896b581ec267cafd0b9a8f5d466a73dad9a1a"
 
 [[files]]
-file = "mods/muxlegends-1.2.0.jar"
-hash = "1591be87b0c9785d5eefcd56738ea64ce8af96cd8dc1c6957dc0f9bb6d4676d5"
+file = "mods/muxlegends-1.2.1.jar"
+hash = "a3117a268a89fa0fe156a913e85f1d502d1cb369a83a040baf0a120b2ed03db0"
 
 [[files]]
 file = "mods/muxoutfit-1.0.0.jar"
 hash = "03590924923dd0c3b3a3846930c1cb8c0f17ac366e9786ca3f53e9e342a57602"
 
 [[files]]
-file = "mods/muxpirates-1.1.1.jar"
-hash = "ba2f2a21b2e82161b68136d03f85b61c41dbb23c99b35a51730c18888e252da3"
+file = "mods/muxpirates-1.1.2.jar"
+hash = "142122aca43c7964965a1e1cadc2d54260e7e42c504a3a7a584d242d70fa7e9b"
 
 [[files]]
-file = "mods/muxrail-1.1.0.jar"
-hash = "80af821a8eeb0d0d768c8edcb1279bf877626dcd4b1650f17f33da872343ee46"
+file = "mods/muxrail-1.1.1.jar"
+hash = "ce6ca1ce1da4a6e6b278864dd811c5eedafea540d91f8f262a3f6ebf1c3c4d5b"
 
 [[files]]
-file = "mods/muxranch-1.1.2.jar"
-hash = "7f49e8f562d1ae8cfa8ee83142dc2c52da3d1b5821055213c245baf3e745baa8"
+file = "mods/muxranch-1.1.3.jar"
+hash = "fdd1a2970e1cf44c0188552bb1dedc949855784ec0445c191e3b8a309d96e900"
 
 [[files]]
-file = "mods/muxsaloon-1.1.1.jar"
-hash = "24c491ec3341a5656e5fda9551f46a50a103118451d4bfc708c629de29589c85"
+file = "mods/muxsaloon-1.1.2.jar"
+hash = "3cfa5d5652270041c183b6e8f301ad9ecede31281d99957e68fced470613f2ac"
 
 [[files]]
 file = "mods/muxtalltales-1.0.0.jar"
@@ -73,20 +73,20 @@ file = "mods/muxterritories-1.0.0.jar"
 hash = "f734bd8e5d2ec915a10de76dae65c3dbd3363fd626e96e706421935c6c938aa2"
 
 [[files]]
-file = "mods/muxtowns-1.1.0.jar"
-hash = "7e18bbd57f47b8a4ac50ab7d8aa4ff849e9be8bdf8b671615eba0c9f8e1dd3f8"
+file = "mods/muxtowns-1.1.1.jar"
+hash = "08c20ca4a02d18c4d0d81b32c6d167f2ff6cc6f195077964b66131c900d6cfbf"
 
 [[files]]
-file = "mods/muxtrail-0.4.0.jar"
-hash = "914597b9538829958b6d87641a82a0473f17fe0039e05d807b58862529b12a44"
+file = "mods/muxtrail-0.4.1.jar"
+hash = "cb09b7d5bc2f527a5fe97922bb74e2f86233e398b0be46016c2fc77f445ba70f"
 
 [[files]]
-file = "mods/muxwest-1.2.1.jar"
-hash = "aa3723aadd2a175443fb0b62a6c7eca24fb8186752c9badee0e2bd916622472a"
+file = "mods/muxwest-1.2.2.jar"
+hash = "998c57f17fae919ca0e5c1686b038534784ac89d54bc3463cc98e4a4fd3d7934"
 
 [[files]]
-file = "mods/muxwildlands-1.3.0.jar"
-hash = "f76210a80f1a9155cd1b33eb4ac9f4e1709627358293b9ddb8ef1e8f39128f15"
+file = "mods/muxwildlands-1.3.1.jar"
+hash = "ae8b85e3dfe4cb92eb5e0d3e6ccfcc3e9bf68a6077cb2c8687a6f948a1c1f130"
 
 [[files]]
 file = "mods/myoutlawhome-1.2.0.jar"
