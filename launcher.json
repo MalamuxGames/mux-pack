@@ -16,7 +16,7 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.1.1",
+      "version": "2.1.2",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "15 MB",
@@ -29,6 +29,21 @@
         "Look for a high barn roof in open country. Check the pantry and climb the hayloft ladder."
       ],
       "news": [
+        {
+          "title": "Watch the outlaw’s gun hand",
+          "tag": "Pack update",
+          "date": "Dec 16, 2026",
+          "release": "2.1.2",
+          "body": "Bandits raise their guns, track a target and kick back as they fire. Listen for a deer stamping a warning, a hog starting its charge and prairie dogs answering along a burrow line. Update the pack before joining.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Listen for mountain lions after dark",
           "tag": "Pack update",

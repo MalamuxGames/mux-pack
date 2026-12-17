@@ -9,8 +9,8 @@ file = "mods/muxexpeditions-1.0.2.jar"
 hash = "f5bc97a37e61930e2b08352995185ea4f7db06b447f854a542102d9b5bce728e"
 
 [[files]]
-file = "mods/muxfauna-1.2.1.jar"
-hash = "1a4d4d5506301b4a24949f754236506c55af5bf50820fe61f2dd0c44c3edc07c"
+file = "mods/muxfauna-1.3.0.jar"
+hash = "2486a1837e5ef31762074af40381e56490c0be30d6e26ac297217fefc7f027ad"
 
 [[files]]
 file = "mods/muxfishing-1.1.1.jar"
@@ -41,8 +41,8 @@ file = "mods/muxrail-1.1.0.jar"
 hash = "80af821a8eeb0d0d768c8edcb1279bf877626dcd4b1650f17f33da872343ee46"
 
 [[files]]
-file = "mods/muxranch-1.1.1.jar"
-hash = "09129ac8eb65135b29a82563f1b3376bf15d17b5db8a48c0a083a5242fca78e4"
+file = "mods/muxranch-1.1.2.jar"
+hash = "7f49e8f562d1ae8cfa8ee83142dc2c52da3d1b5821055213c245baf3e745baa8"
 
 [[files]]
 file = "mods/muxsaloon-1.1.1.jar"
@@ -57,8 +57,8 @@ file = "mods/muxtrail-0.4.0.jar"
 hash = "914597b9538829958b6d87641a82a0473f17fe0039e05d807b58862529b12a44"
 
 [[files]]
-file = "mods/muxwest-1.2.0.jar"
-hash = "50fbf5ab3c90eb0e5fe3a8a7c8fa1119efb2698e6e5121934f5697ac9b45469c"
+file = "mods/muxwest-1.2.1.jar"
+hash = "aa3723aadd2a175443fb0b62a6c7eca24fb8186752c9badee0e2bd916622472a"
 
 [[files]]
 file = "mods/muxwildlands-1.3.0.jar"
