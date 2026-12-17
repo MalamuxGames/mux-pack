@@ -16,7 +16,7 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.6",
+      "version": "2.3.7",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "27 MB",
@@ -35,6 +35,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "A softer sun",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.7",
+          "body": "The sun now has a round disc and a soft halo. The spokes and streaks are gone, with a smooth transition from daylight to golden hour.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Sundown shaders",
           "tag": "Pack update",
