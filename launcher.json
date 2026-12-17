@@ -16,7 +16,7 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.2",
+      "version": "2.3.3",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "28 MB",
@@ -35,6 +35,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "Hickory handles and a sharper axe",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.3",
+          "body": "All seven kinds of axes and shovels have new artwork, from wood to netherite. Look for a curved axe blade, a centered shovel head and leather-wrapped hickory handles. The icons match the tools in your hands. Choose Update Modpack to get the new art.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Claim your corner of the frontier",
           "tag": "Pack update",
