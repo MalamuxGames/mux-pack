@@ -1,1 +1,0 @@
-resourcePacks:["vanilla", "mod_resources", "file/Faithful 32x - 26.3.zip", "file/FreshAnimations_v1.11.2_26.1+.zip", "file/[1.6] Enhanced Boss Bars.zip"]

@@ -1,185 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/global_packs.toml"
-hash = "059af1841a7e96ea062e77b871024b53b44dd2747bbbce1bac001cd3952835d0"
-
-[[files]]
-file = "mods/adventurez-neoforge-1-6-2-26-3.pw.toml"
-hash = "16d82aabe48f179fea79723ecfa63880295c2106f2ee387b0699c32e5ea00f01"
-metafile = true
-
-[[files]]
-file = "mods/animal-feeding-trough-1-2-1-26-3-neoforge.pw.toml"
-hash = "30b89c33a03f32209a5381eba0c35aec1a2daba5bf48272ffcca0cb445f1c9f8"
-metafile = true
-
-[[files]]
-file = "mods/appleskin-neoforge-mc26-3-3-0-10.pw.toml"
-hash = "a4bd6a9021471651ee69f449b548750affe37aab36e2fb3f1ddc65dd937f21fc"
-metafile = true
-
-[[files]]
-file = "mods/balm-neoforge-26-3-26-3-0-4.pw.toml"
-hash = "09939517e5b637a016e79e6ef212daeb69b4808c1cdd602fa22ff651f432701c"
-metafile = true
-
-[[files]]
-file = "mods/bclib-26-303-0-neoforge.pw.toml"
-hash = "e39da6fa24431fdb50ffaeb7cebe0da2b22874c14ecf9771806b97e290621ed1"
-metafile = true
-
-[[files]]
-file = "mods/better-end-26-303-0-neoforge.pw.toml"
-hash = "d1fa7db556f1458b7fc999a42b4ea6e036642681e5bbe6ba6c190b724e7af685"
-metafile = true
-
-[[files]]
-file = "mods/better-nether-26-303-0-neoforge.pw.toml"
-hash = "97b64dab5f44e8c4c61fa9889ef87cd6abf648d265bd1e98adccb6f6960d88dc"
-metafile = true
-
-[[files]]
-file = "mods/chunky-neoforge-1-5-116.pw.toml"
-hash = "1ea01dbbe965f4bfd263fc3c2a764217766e352e5a037eb9bdae184ed4f876bb"
-metafile = true
-
-[[files]]
-file = "mods/cloth-config-neoforge-26-3-172.pw.toml"
-hash = "205f69c0c82d5f26a1134c4193b6c103544e0472e974990edb48169f2d1921c9"
-metafile = true
-
-[[files]]
-file = "mods/collective-26-3-0-8-97.pw.toml"
-hash = "bb6b38c6675fc8f8c9549e122228fea3fc4b232ac16c24cd078f9c8730156f2b"
-metafile = true
-
-[[files]]
-file = "mods/curios-neoforge-17-0-2-26-3.pw.toml"
-hash = "63ef2c0358ee74847ec9f67483b049bbe9a63f543d6f3b186e501d694da635e7"
-metafile = true
-
-[[files]]
-file = "mods/easy-villagers-neoforge-1-1-49-26-3.pw.toml"
-hash = "eebe94eab78bc47565278499ddba964ae6056a9298c28f5eb6a7f2371ba790e3"
-metafile = true
-
-[[files]]
-file = "mods/enchantmentdescriptions-neoforge-mc26-3-26-3-0-2.pw.toml"
-hash = "ac6d50cccbbd35fc416b9b9e7a41e2a289f175c9fcc13836fb202a9637182df9"
-metafile = true
-
-[[files]]
-file = "mods/entity-model-features-3-3-16-26-3-neoforge.pw.toml"
-hash = "55cb856b5aad027ce1223f53ce9191e46b258a3e218e0d14b336b008a5d4b95b"
-metafile = true
-
-[[files]]
-file = "mods/entity-texture-features-7-2-9-26-3-neoforge.pw.toml"
-hash = "ca27290cb3d43c16fdccd32ca38a7722ddf332f4fa82b927d47e07359d61b523"
-metafile = true
-
-[[files]]
-file = "mods/entityculling-neoforge-1-12-3-mc26-3.pw.toml"
-hash = "deb8122142906a625ce372eb898721257fc02d113355d6de0a21dc1b4c8ac625"
-metafile = true
-
-[[files]]
-file = "mods/explorerscompass-26-3-3-3-2-neoforge.pw.toml"
-hash = "7eb0fd6c6c531f720055c20e319df202dd81dc6402e793c731d7c8eaa0379592"
-metafile = true
-
-[[files]]
-file = "mods/ferritecore-9-0-0-neoforge.pw.toml"
-hash = "ca75d288bb8eaa4a37fd0330651a0bb1e98866273617f435f799697c14989daa"
-metafile = true
-
-[[files]]
-file = "mods/friendsandfoes-neoforge-5-0-7-mc26-3.pw.toml"
-hash = "5dfa84b8cf7ec6752dcaddc43c8298f7a6f27e1230998806f6ba422126692167"
-metafile = true
-
-[[files]]
-file = "mods/globalpacks-neoforge-26-3-26-3-4.pw.toml"
-hash = "e6960f4931b95533ca94cd8d8c9b2370c031ae29a9e1c5602c1f95d88d829141"
-metafile = true
-
-[[files]]
-file = "mods/gravestone-neoforge-1-0-41-26-3.pw.toml"
-hash = "ea2db1777ef77473454e8de91b80308eb763c303990e11ac650bfe1081831e81"
-metafile = true
-
-[[files]]
-file = "mods/guardvillagers-5-0-1-26-3-0.pw.toml"
-hash = "cadb64036c8216445e34fa5c74124956dcbf452d36672b6182d9c2a516ca1792"
-metafile = true
-
-[[files]]
-file = "mods/immediatelyfast-neoforge-1-17-1-26-3.pw.toml"
-hash = "a7be82994c16f64a0df1261babe1391da79fe9aa3b71cc168d5e2258ddff2aa1"
-metafile = true
-
-[[files]]
-file = "mods/incendium-26-3-v5-5-4-26-3.pw.toml"
-hash = "30301f21719f8b11055f5aba84feec4a4d4893604053486a7e2c0c63a69d16c1"
-metafile = true
-
-[[files]]
-file = "mods/iris-neoforge-1-12-3-mc26-3.pw.toml"
-hash = "cd442254f165704b72fc30636f747ced75c17a63ed0ed138f1345eaf08138e8f"
-metafile = true
-
-[[files]]
-file = "mods/jade-mc26-3-neoforge-26-3-5.pw.toml"
-hash = "d1b330c2cfe0aa59bd30bf086b3c2d0fcc5069af4fb9ff401d2ddd2d350bb185"
-metafile = true
-
-[[files]]
-file = "mods/jei-26-3-neoforge-31-24-0-132.pw.toml"
-hash = "0946c72e04f7e42641f9013a58aa9c80c1be17899b6797e1b7df4f1ba0b150eb"
-metafile = true
-
-[[files]]
-file = "mods/lithium-neoforge-0-26-6-mc26-3.pw.toml"
-hash = "b5f027982bd973adb5acbfd5ff5aec409c8da617318760153156915616da4377"
-metafile = true
-
-[[files]]
-file = "mods/mcw-furniture-3-4-2-mc26-3neoforge.pw.toml"
-hash = "175ddecc0ac7060ad0ca6b7672cc6287a7a5e50b2173a3e0a92da7c8b53d6ef7"
-metafile = true
-
-[[files]]
-file = "mods/mezz-config-26-3-neoforge-0-7-3-standalone.pw.toml"
-hash = "c9554660e620c68166314988f330c99411a123d66d220e2a153e7455e1d8cc34"
-metafile = true
-
-[[files]]
-file = "mods/modernfix-neoforge-5-27-23-mc26-3.pw.toml"
-hash = "77a44432ced4c0e5ed4b58d3333cb866ce1d42a83c56658a6b10cfa7a7ec8797"
-metafile = true
-
-[[files]]
-file = "mods/moogsendstructures-universal-1-21-2-2-1.pw.toml"
-hash = "e439fe2dc9c0be6e84d47a139856c97d0e884c3e816f59642f21b7e409b69b50"
-metafile = true
-
-[[files]]
-file = "mods/moogsstructurelib-neoforge-26-3-4-1-1.pw.toml"
-hash = "7e842f7aacc73dc2f162ed4c3ca98627efe3160b7690221c9902d2bc39029a97"
-metafile = true
-
-[[files]]
-file = "mods/mousetweaks-neoforge-mc26-3-2-31.pw.toml"
-hash = "e2bae4f406daf7accf116cbcf85e82ee94f930dc3b88d4905972943761024ca1"
-metafile = true
-
-[[files]]
-file = "mods/mutantmonsters-v26-3-3-mc26-3-x-neoforge.pw.toml"
-hash = "f77c29f309f6e4ef5e35d0b424d97c5b2dddf9c3a8ed83c9bfae6d78c36b5e44"
-metafile = true
-
-[[files]]
 file = "mods/muxcommerce-1.1.0.jar"
 hash = "f8f1775c416a7c12f27543ab3ccfe5e75adc1e855ed835afc3c755fcf27a7922"
 
@@ -188,186 +9,61 @@ file = "mods/muxexpeditions-1.0.2.jar"
 hash = "f5bc97a37e61930e2b08352995185ea4f7db06b447f854a542102d9b5bce728e"
 
 [[files]]
-file = "mods/muxfauna-1.1.0.jar"
-hash = "dafa4807becbfc8429fabb9d4c24cf5f57b67678857ee9fb20ebb3d0f8444802"
+file = "mods/muxfauna-1.2.0.jar"
+hash = "205b6412dab47ee7656c60405a581e6a2c8acb79bd9d28d32875c2684939915a"
 
 [[files]]
-file = "mods/muxfishing-1.1.0.jar"
-hash = "f46f42b03d4b68dbc3ea4d0a13b7a930a5a40902ce0142782db521c89a2d403b"
+file = "mods/muxfishing-1.1.1.jar"
+hash = "669c955fbb2e827c7d250280a07b0a3029f52859e99d141b10a70d26c2892449"
 
 [[files]]
-file = "mods/muxfrontierlib-1.2.0.jar"
-hash = "75329e297b4fd97e937051cb8e9c0730868c6ce7f438296d83769a9643142250"
+file = "mods/muxfrontierlib-1.3.0.jar"
+hash = "654dc5997d6e75561f2771ddc18655e4787e05b74a29fa8657cb59cb74f63cff"
 
 [[files]]
-file = "mods/muxgazette-1.1.0.jar"
-hash = "b82a8e10894e673dfa7b82232dedd6d864bc924fc37292c762f7f3cff96e804b"
+file = "mods/muxgazette-1.1.1.jar"
+hash = "ca5d44381a8f697dd26f49f32fce11e9f170c7b8289831ae78c3bb9996b338d0"
 
 [[files]]
-file = "mods/muxgold-1.2.0.jar"
-hash = "fb858eeedce85d3bbfa9e4b8ef1f056020f1815611ca84e8f28cf75580c56972"
+file = "mods/muxgold-1.2.1.jar"
+hash = "46397a282039e94c547a9fa320cad3b2c02ec1678f1344935d32a0023f362783"
 
 [[files]]
 file = "mods/muxlegends-1.2.0.jar"
 hash = "1591be87b0c9785d5eefcd56738ea64ce8af96cd8dc1c6957dc0f9bb6d4676d5"
 
 [[files]]
-file = "mods/muxpirates-1.1.0.jar"
-hash = "ea8f8a48b7bd027db7346ef971f62eebdc34e5d6d40ed64c7505d2615d30a7c8"
+file = "mods/muxpirates-1.1.1.jar"
+hash = "ba2f2a21b2e82161b68136d03f85b61c41dbb23c99b35a51730c18888e252da3"
 
 [[files]]
 file = "mods/muxrail-1.1.0.jar"
 hash = "80af821a8eeb0d0d768c8edcb1279bf877626dcd4b1650f17f33da872343ee46"
 
 [[files]]
-file = "mods/muxranch-1.1.0.jar"
-hash = "d2af2c308e6b6746df3ca79e4c2e251bfd1c3322e7ca94de0a7d99da681b9063"
+file = "mods/muxranch-1.1.1.jar"
+hash = "09129ac8eb65135b29a82563f1b3376bf15d17b5db8a48c0a083a5242fca78e4"
 
 [[files]]
-file = "mods/muxsaloon-1.1.0.jar"
-hash = "7934fc53c999ff629ad4b142383a8c369e222e3841580b3ebc948747c822b0d9"
+file = "mods/muxsaloon-1.1.1.jar"
+hash = "24c491ec3341a5656e5fda9551f46a50a103118451d4bfc708c629de29589c85"
 
 [[files]]
 file = "mods/muxtowns-1.1.0.jar"
 hash = "7e18bbd57f47b8a4ac50ab7d8aa4ff849e9be8bdf8b671615eba0c9f8e1dd3f8"
 
 [[files]]
-file = "mods/muxtrail-0.3.0.jar"
-hash = "5f71ef595c9afe225e9c34ac09f7b25a6f3de82840096a7d8a677c1cb5b2eaba"
+file = "mods/muxtrail-0.4.0.jar"
+hash = "914597b9538829958b6d87641a82a0473f17fe0039e05d807b58862529b12a44"
 
 [[files]]
-file = "mods/muxwest-1.1.0.jar"
-hash = "e1257e6fab6b3dabd12875a2274ac136d6c91f75b59d09a0acee0d04abf33374"
+file = "mods/muxwest-1.2.0.jar"
+hash = "50fbf5ab3c90eb0e5fe3a8a7c8fa1119efb2698e6e5121934f5697ac9b45469c"
 
 [[files]]
-file = "mods/muxwildlands-1.2.0.jar"
-hash = "db76fb8b3dc844fdb02270421d95b0f83a082ba5cbe50d66ed4fafd7edb92652"
+file = "mods/muxwildlands-1.3.0.jar"
+hash = "f76210a80f1a9155cd1b33eb4ac9f4e1709627358293b9ddb8ef1e8f39128f15"
 
 [[files]]
 file = "mods/myoutlawhome-1.2.0.jar"
 hash = "a48357c2a52f831952734cffbb6d5d52be089bf9652d754692ab5c55f70b3457"
-
-[[files]]
-file = "mods/naturescompass-26-3-3-3-1-neoforge.pw.toml"
-hash = "75ee92b522c307bd041a62aca1fec3df6849cd2c6d5f7d6edd75b06a12fa2b27"
-metafile = true
-
-[[files]]
-file = "mods/nullscape-26-3-v2-0-1-26-3.pw.toml"
-hash = "2179f6bc2dfd00695b0fd82e90fdffcb47bedc326ab9d8e9d2414dcef9e7841a"
-metafile = true
-
-[[files]]
-file = "mods/open-parties-and-claims-neoforge-26-3-0-34-1.pw.toml"
-hash = "444572fddc6fcecd610b7ec1022994a736f3dda2ebd9161cce95f741dc05f7ae"
-metafile = true
-
-[[files]]
-file = "mods/pricklemc-neoforge-mc26-3-26-3-0-2.pw.toml"
-hash = "cc71c2222a5bf8401021423589c782ac6e472fbf121ba41d5ba4df8705bdc4a5"
-metafile = true
-
-[[files]]
-file = "mods/puzzleslib-v26-3-19-mc26-3-x-neoforge.pw.toml"
-hash = "5c98f71cdc443d4a3fcb83e70a74817de44c5ff0c27a8964a5024a17a2b5652a"
-metafile = true
-
-[[files]]
-file = "mods/shogi-neoforge-26-3-26-3-0-3.pw.toml"
-hash = "06148a9186a2f28a62df6ba6d52850d87405497c1ea35ea422c20628d7fd2e35"
-metafile = true
-
-[[files]]
-file = "mods/sodium-neoforge-0-9-4-mc26-3.pw.toml"
-hash = "3e78dfcb3d6473427b21a2f45874eee21fbcd3a399f1ce0eb5314f850f87a185"
-metafile = true
-
-[[files]]
-file = "mods/sophisticatedbackpacks-26-3-3-26-29-2294.pw.toml"
-hash = "581b7b33b87324cd1c05bf00ed7695c27fcd54d0d9145b6787cdf13bfa0a1219"
-metafile = true
-
-[[files]]
-file = "mods/sophisticatedcore-26-3-1-5-48-2535.pw.toml"
-hash = "00e854e910e17874e7bc8cca95c7a1969692f62cbd6fbb4398654fb00bc740d9"
-metafile = true
-
-[[files]]
-file = "mods/sophisticatedstorage-26-3-1-5-140-2274.pw.toml"
-hash = "780b9da514239be99459564ec1bf107774014b786fa8214d1470f72f6aecd747"
-metafile = true
-
-[[files]]
-file = "mods/sound-physics-remastered-neoforge-1-5-5-26-3.pw.toml"
-hash = "4b78c8a440d0d5abf41872853f0eae8fe095c91b376aa1d386d6be63b4445a0c"
-metafile = true
-
-[[files]]
-file = "mods/storagedelight-26-10-05-26-3-neoforge.pw.toml"
-hash = "3b4bb81de038392894183e95f00f1673919d13483678a93d8df0b02aac00f517"
-metafile = true
-
-[[files]]
-file = "mods/travelersbackpack-neoforge-26-3-11-4-8.pw.toml"
-hash = "9f3d3975e94f6136707a6629086492316377d9fac5840a6275fbc1d1bffb1115"
-metafile = true
-
-[[files]]
-file = "mods/tru-e-ending-1-1-4d.pw.toml"
-hash = "fbf7ad27b4f65144b47cd95c8457f502ad52a13c1055c5fa3b9764efbd434662"
-metafile = true
-
-[[files]]
-file = "mods/villagernames-26-3-0-9-0.pw.toml"
-hash = "62ba1086d40677bd9f19c88b408bffa37a5ceb7bc4ebf6ab1c84985c2c7c02bd"
-metafile = true
-
-[[files]]
-file = "mods/voicechat-neoforge-2-6-28-26-3.pw.toml"
-hash = "6381553b80cdafafa01b47834984dcb1ae988aa11d9f3f7049e988430f928427"
-metafile = true
-
-[[files]]
-file = "mods/waystones-neoforge-26-3-26-3-0-4.pw.toml"
-hash = "3e3d666a00de32b50322c6ac3bf23ddb4c18f86be41eb7f80b3d0ef05443a9cf"
-metafile = true
-
-[[files]]
-file = "mods/worldweaver-26-303-0-neoforge.pw.toml"
-hash = "6f9abf5922adaab9d6215e0e0464c3cfb556548b4aaf85601fbd7df276eb8f1f"
-metafile = true
-
-[[files]]
-file = "mods/wunderlib-26-303-0-neoforge.pw.toml"
-hash = "7eb86608abc311b9b4a4a8e85dd6658b127f96ae5a69f5029722af7028b96a2a"
-metafile = true
-
-[[files]]
-file = "mods/xaerominimap-neoforge-26-3-26-6-3.pw.toml"
-hash = "067dfcfec069e94f192771112982f67e687ae196772f0d3ef312683fe3a4d935"
-metafile = true
-
-[[files]]
-file = "mods/xaeroworldmap-neoforge-26-3-1-47-3.pw.toml"
-hash = "9b8b48584eb57efb2ef992679b91de09d3b40718de54a8ebba7c1d7aea031ed5"
-metafile = true
-
-[[files]]
-file = "options.txt"
-hash = "185fd47710242364eae3e88a74173f18479264809c896f35b52556915a34f754"
-preserve = true
-
-[[files]]
-file = "resourcepacks/1-6-enhanced-boss-bars.pw.toml"
-hash = "fcefa01d810e050cf43083455f8fa3586093d1ca84ecd7b9cd3ea436c073d6d8"
-metafile = true
-
-[[files]]
-file = "resourcepacks/faithful-32x-26-3.pw.toml"
-hash = "c47284a9f7a9e88f994c76c40c6a066ea6d98732be4a29c03997017ec2f12c07"
-metafile = true
-
-[[files]]
-file = "resourcepacks/freshanimations-v1-11-2-26-1.pw.toml"
-hash = "c9a1f064da9142de53a19da3f70f8c2a063b017d0cf6e6fd1e6c61bf54b618a3"
-metafile = true

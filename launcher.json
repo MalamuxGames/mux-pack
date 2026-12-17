@@ -1,0 +1,113 @@
+{
+  "packs": [
+    {
+      "id": "frontier",
+      "name": "Frontier Wildlands",
+      "title": [
+        "Frontier",
+        "Wildlands"
+      ],
+      "description": "Ride past working stock ranches, search the hayloft for tack and file a deed for your own spread.",
+      "theme": {
+        "accent": "#ffba52",
+        "surface": "#141416",
+        "shade": "#421d11"
+      },
+      "art": "art/frontier.png",
+      "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
+      "server": "cheerleader-blanc.tun.ply.gg",
+      "version": "2.1.0",
+      "minecraft": "26.3",
+      "neoforge": "26.3.0.119",
+      "size": "15 MB",
+      "mods": 17,
+      "tips": [
+        "Type /outfitter to learn Muxcraft recipes. Open the recipe book at your crafting table.",
+        "Use /saddlebags for 27 personal slots and /reclaim to collect lost gear in survival.",
+        "Mark camp with /bearing save camp. Use /bearing ride camp for a heading and distance.",
+        "File /deed claim on open land. Only grant /deed trust to someone you trust with every plot.",
+        "Look for a high barn roof in open country. Check the pantry and climb the hayloft ladder."
+      ],
+      "news": [
+        {
+          "title": "Stock ranches on the frontier",
+          "tag": "Pack update",
+          "date": "Dec 16, 2026",
+          "release": "2.1.0",
+          "body": "Follow the water tower to a working ranch. A hayloft ladder leads to a cache above the stalls, and the farmhouse pantry holds provisions for the ride home. Open /trail to find Life on the range. Update before joining. Use /reclaim in survival to recover your old grave contents.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ],
+            [
+              "art/mesa.png",
+              "Mesa country"
+            ]
+          ]
+        },
+        {
+          "title": "The Frontier Trail",
+          "tag": "Pack update",
+          "date": "Dec 16, 2026",
+          "release": "2.0.0-rc7",
+          "body": "A broken wagon is more than a roadside landmark. Look for the marker to start a local story. Nine sites bring 27 stories to the Wildlands. Open /trail to pin your next task or check the stamps in your journal.",
+          "cover": "art/news.png",
+          "strip": 0,
+          "shots": [
+            [
+              "art/wagon.png",
+              "Broken freight wagon"
+            ],
+            [
+              "art/journal.png",
+              "Trail journal"
+            ]
+          ]
+        },
+        {
+          "title": "Into the Wildlands",
+          "tag": "World generation",
+          "date": "Dec 16, 2026",
+          "body": "The server started fresh on rc7. Explore the terracotta ridges, trace the edges of the canyons and keep an eye out for trail markers as you head away from spawn.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/mesa.png",
+              "Terracotta country"
+            ],
+            [
+              "art/canyon.png",
+              "Canyon rim"
+            ],
+            [
+              "art/town.png",
+              "Frontier town"
+            ]
+          ]
+        },
+        {
+          "title": "Frontier Railroads",
+          "tag": "Mod spotlight",
+          "date": "Dec 15, 2026",
+          "body": "Build a locomotive at the Engine Works, couple a passenger car and connect two named stations. Take coal and water for the trip. Use W and S to change the throttle and H to sound the whistle.",
+          "cover": "art/news.png",
+          "strip": 2,
+          "shots": [
+            [
+              "art/train.png",
+              "Rolling stock"
+            ],
+            [
+              "art/yard.png",
+              "Locomotive lineup"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
