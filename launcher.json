@@ -16,7 +16,7 @@
       "art": "art/frontier.png",
       "url": "https://malamuxgames.github.io/mux-pack/pack/pack.toml",
       "server": "cheerleader-blanc.tun.ply.gg",
-      "version": "2.3.5",
+      "version": "2.3.6",
       "minecraft": "26.3",
       "neoforge": "26.3.0.119",
       "size": "27 MB",
@@ -25,7 +25,7 @@
         "Press M then D in the atlas to see deeds. Select a nearby plot and choose Claim plot.",
         "Try F5 in third person to see your rider lean into a sprint or settle into the saddle.",
         "Open Options → Language to choose Español. Press J to read the trail journal in your selected language.",
-        "Press G to preview lighting and shadows. Use Lean for lighter graphics or return to Plain.",
+        "Press G to try Sundown shaders. Pick Balanced, Cinematic or Off, then select Keep.",
         "Press K for your harness and Tall Tales. Search @muxoutfit in the E catalogue for storage recipes.",
         "Use a Brass Linking Key on a Stock Register, then on your nearby cabinets to search them together.",
         "Take a warrant out into open country. Try it on sand, stone or gravel and watch the ground.",
@@ -35,6 +35,21 @@
         "Voice starts off. Opt in under K, then hold V to talk nearby or Z to talk to your posse."
       ],
       "news": [
+        {
+          "title": "Sundown shaders",
+          "tag": "Pack update",
+          "date": "Dec 17, 2026",
+          "release": "2.3.6",
+          "body": "Ride out at golden hour to see warm skies, dusty ridges and glints on the water. Press G to compare Balanced, Cinematic and Off, then select Keep. Lean and Plain leave the shader off.",
+          "cover": "art/news.png",
+          "strip": 1,
+          "shots": [
+            [
+              "art/canyon.png",
+              "Wildlands canyon"
+            ]
+          ]
+        },
         {
           "title": "Copper Bend at sundown",
           "tag": "Pack update",
